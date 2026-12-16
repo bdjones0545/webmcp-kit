@@ -1,8 +1,8 @@
 {
   "name": "@bdjones/webmcp-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared WebMCP runtime: read-only tool registration, feature-flagged polyfill loading, and a React hook.",
-  "license": "UNLICENSED",
+  "license": "Apache-2.0",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -17,7 +17,9 @@
   "files": [
     "dist",
     "templates",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "NOTICE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

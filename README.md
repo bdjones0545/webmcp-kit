@@ -2,7 +2,11 @@
 
 WebMCP Kit lets a React page expose selected data to AI agents. For example, an agent can read the number of results on the page without receiving the records behind that count.
 
-This is a shared dependency for our apps. Its current license is `UNLICENSED`. The example below documents how those apps use it.
+Install from GitHub in a React 18+ project. The repository includes the compiled JavaScript and TypeScript declarations.
+
+```sh
+npm install github:bdjones0545/webmcp-kit#v0.1.1 @mcp-b/webmcp-types@5.0.1
+```
 
 [Explore the AgentExchange catalog](https://www.agentsexchange.ai/buy?utm_source=github&utm_medium=webmcp&utm_campaign=ax-09) · [Read the WebMCP proposal](https://github.com/webmachinelearning/webmcp)
 
@@ -47,3 +51,7 @@ npm run verify:dist
 ```
 
 The apps install this package from GitHub. Commit the rebuilt [dist](dist/) files alongside any changes to [src](src/). The verification command rebuilds the package and checks the output against the committed files.
+
+## License
+
+[Apache License 2.0](LICENSE) · [Notice](NOTICE)
